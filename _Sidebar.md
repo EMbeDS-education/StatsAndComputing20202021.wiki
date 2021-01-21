@@ -1,4 +1,4 @@
-* [Home](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/Home)
+[Home](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/Home)
 * [AS](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/AS)
 * [TSL](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/TSL)
 * [IPDP](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP)
