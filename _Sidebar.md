@@ -1,9 +1,9 @@
-## Cross-course material
+## All courses
 * [Home](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/Home)
 * [Datasets](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/Datasets)
 
 
-## Course-specific material
+## Course-specific
 * [AS](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/AS)
 * [TSL](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/TSL)
 * [IPDP](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP)
