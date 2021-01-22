@@ -5,10 +5,10 @@
 
 ## Course-specific
 * [AS](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/AS)
-  * [Book your seat in the classroom](https://docs.google.com/spreadsheets/d/1mJuChrUBFfLHJXjtGl6oi6ZFpJ2aozwBrvPjliMpfDA/edit#gid=1245551555)
+  * [Reserve a classroom seat](https://docs.google.com/spreadsheets/d/1mJuChrUBFfLHJXjtGl6oi6ZFpJ2aozwBrvPjliMpfDA/edit#gid=1245551555)
 * [TSL](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/TSL)
-  * [Book your seat in the classroom](https://docs.google.com/spreadsheets/d/1mJuChrUBFfLHJXjtGl6oi6ZFpJ2aozwBrvPjliMpfDA/edit#gid=1198737376)
+  * [Reserve a classroom seat](https://docs.google.com/spreadsheets/d/1mJuChrUBFfLHJXjtGl6oi6ZFpJ2aozwBrvPjliMpfDA/edit#gid=1198737376)
 * [IPDP](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP)
-  * [Book your seat in the classroom](https://docs.google.com/spreadsheets/d/1mJuChrUBFfLHJXjtGl6oi6ZFpJ2aozwBrvPjliMpfDA/edit#gid=0)
+  * [Reserve a classroom seat](https://docs.google.com/spreadsheets/d/1mJuChrUBFfLHJXjtGl6oi6ZFpJ2aozwBrvPjliMpfDA/edit#gid=0)
   * [Setup your machine](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP-Setup-your-machine)
   * [Slides and code](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP-Slides-and-code)
