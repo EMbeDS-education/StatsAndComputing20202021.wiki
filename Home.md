@@ -4,3 +4,9 @@ Please visit the page of interest or use the links in the right-sidebar
 - [Applied Statistics](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/AS)
 - [Topics in Statistical Learning](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/TSL)
 - [Introduction to Programming and Data Processing](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP)
+
+<object data="http://yoursite.com/the.pdf" type="application/pdf" width="700px" height="700px">
+    <embed src="http://yoursite.com/the.pdf">
+        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="http://yoursite.com/the.pdf">Download PDF</a>.</p>
+    </embed>
+</object>
