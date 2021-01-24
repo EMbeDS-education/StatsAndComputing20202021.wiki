@@ -1,5 +1,6 @@
 ## All courses
 * [Home](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/Home)
+* [General calendar](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/GeneralCalendar.pdf)
 * [Datasets](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/Datasets)
 
 
