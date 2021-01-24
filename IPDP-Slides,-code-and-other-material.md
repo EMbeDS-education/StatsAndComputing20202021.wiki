@@ -1,4 +1,4 @@
-## Get the slides and jupyter notebooks used in class
+## Module 1
 ### Class 1: 
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/IPDP/slides/01introduction.pdf)
 * Juypter notebooks: 
@@ -61,11 +61,15 @@ https://htmlpreview.github.io/?https://github.com/EMbeDS-education/StatsAndCompu
     * Created or modified in class
         * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/IPDP/jupyter/jupyterNotebooks/inclass/07NumPy_PandasInClass.ipynb) 
 
+## Module 2
+### Class 1: 
 
+### Class 2: 
+
+### Class 3: 
+
+---
 # Further material
 Images, CSV files and other files necessary in some of the notebooks
 * [images](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/master/IPDP/jupyter/jupyterNotebooks/images)
 * [csv files](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/master/IPDP/jupyter/jupyterNotebooks/csv)
-
----
-NOTE: The video registrations of our classes and the results of the Kahoot quizzes are available in our team in MS Teams
