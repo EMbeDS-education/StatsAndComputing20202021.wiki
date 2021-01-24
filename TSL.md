@@ -26,7 +26,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 * Resampling methods, Cross Validation, the Bootstrap and permutation-based techniques. 
 
 **Module 2**
-* Feature selection and penalized fitting techniques for linear and generalized linear models
+* Feature selection and penalized fitting techniques for Linear and Generalized Linear Models
 * Supervised dimension reduction; Sufficient Dimension Reduction and related techniques.
 
 Compared to traditional courses on regression, linear models and multivariate statistics, the focus will be on analyzing actual datasets of interest to the students through group projects and Practicum sessions associated to each lecture. Where possible, we will also coordinate some content and Practicum activities with the course Introduction to Programming and Data Processing (Module 1: 20h, February 22 – March 12, 2021; Module 2: 10h, March 22 – April 4, 2021).
