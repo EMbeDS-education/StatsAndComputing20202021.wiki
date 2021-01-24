@@ -7,4 +7,3 @@ Please visit the page of interest or use the links in the right-sidebar
 
 Please find the general calendar at:
 - [General calendar](https://docs.google.com/viewer?url=https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/GeneralCalendar.pdf)
-- [General calendar](https://docs.google.com/viewer?url=https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/GeneralCalendar.docx)
