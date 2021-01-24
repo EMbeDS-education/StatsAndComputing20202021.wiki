@@ -2,7 +2,7 @@ This is the home page of the course Topics in Statistical Learning, Modules 1 an
 
 Schedule and logistic information can be found in the general Calendar.
 
-The right-sidebar can be used to navigate pages related to the course -- in particular, to reserve a classroom seat and mark attendance, and to access slides, code and materials for our Lectures and Practicum sessions.
+The right-sidebar can be used to navigate pages related to the course, e.g., to consult the calendar, access example datasets, reserve a classroom seat and mark attendance, and retrieve slides, code and materials for our Lectures and Practicum sessions.
 
 
 ***
