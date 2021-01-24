@@ -63,10 +63,16 @@ https://htmlpreview.github.io/?https://github.com/EMbeDS-education/StatsAndCompu
 
 ## Module 2
 ### Class 1: 
+* Juypter notebooks: 
+    * [Topic](url)
 
 ### Class 2: 
+* Juypter notebooks: 
+    * [Topic](url)
 
 ### Class 3: 
+* Juypter notebooks: 
+    * [Topic](url)
 
 ---
 # Further material
