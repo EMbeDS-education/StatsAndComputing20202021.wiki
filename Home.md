@@ -5,5 +5,5 @@ Please visit the page of interest or use the links in the right-sidebar
 - [Topics in Statistical Learning](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/TSL)
 - [Introduction to Programming and Data Processing](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP)
 
-<embed src="https://drive.google.com/viewerng/
-viewer?embedded=true&url=http://example.com/the.pdf" width="500" height="375">
+Please find the general calendar at:
+- [General calendar](https://docs.google.com/viewer?url=https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/GeneralCalendar.pdf)
