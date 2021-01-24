@@ -7,3 +7,16 @@ Please visit the page of interest or use the links in the right-sidebar
 
 Please find the general calendar at:
 - [General calendar](https://docs.google.com/viewer?url=https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/GeneralCalendar.pdf)
+
+---
+## Disclaimer:
+* Due to the pandemic, we will try to perform the courses in blended mode with students attending
+  * in presence in the indicated classrooms
+  * remotely, using WebEx
+* Before each class, we will 
+  * confirm whether the students are allowed in the classroom
+  * provide information to attend remotely using WebEx
+* Students interested in attending in presence should reserve a seat using the links in the right-sidebar
+  * Reservations operate on first-come-first-served bases
+  * The document has a counter indicating the seats still available for each class
+* After each class, please mark your attendance using the link in the right-sidebar
