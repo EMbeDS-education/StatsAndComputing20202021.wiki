@@ -4,7 +4,11 @@ Schedule and logistic information can be found in the general Calendar.
 
 The right-sidebar can be used to navigate pages related to the course -- in particular, to reserve a classroom seat and mark attendance, and to access slides, code and materials for our Lectures and Practicum sessions.
 
-Below is **Syllabus Information** (as of Jan 24, 2021 –- subject to change)
+
+***
+
+
+**SYLLABUS INFORMATION** (_as of Jan 24, 2021 –- subject to change_)
 
 **Instructor**: Francesca Chiaromonte (francesca.chiaromonte@santannapisa.it)
 
@@ -29,7 +33,7 @@ Below is **Syllabus Information** (as of Jan 24, 2021 –- subject to change)
 
 Compared to traditional courses on regression, linear models and multivariate statistics, the focus will be on analyzing actual datasets of interest to the students through group projects and Practicum sessions associated to each lecture. Where possible, we will also coordinate some content and Practicum activities with the course Introduction to Programming and Data Processing (Module 1: 20h, February 22 – March 12, 2021; Module 2: 10h, March 22 – April 4, 2021).
 
-**Materials**: Our reference text will be An Introduction to Statistical Learning – with Applications in R (James, Witten, Hastie, Tibshirani; Springer 2013). Two copies of the book are available at the SSSA library. Where possible and appropriate, we will also utilize an active learning approach, leveraging publicly available MOOC materials associated with this textbook. See:
+**Materials**: Our reference text will be _An Introduction to Statistical Learning – with Applications in R_ (James, Witten, Hastie, Tibshirani; Springer 2013). Two copies of the book are available at the SSSA library. Where possible and appropriate, we will also utilize an active learning approach, leveraging publicly available MOOC materials associated with this textbook. See:
 * http://www.springer.com/it/book/9781461471370 
 * http://www-bcf.usc.edu/~gareth/ISL/
 * http://www.r-bloggers.com/in-depth-introduction-to-machine-learning-in-15-hours-of- expert-videos/   
@@ -46,6 +50,8 @@ Slides and other support materials for this course (together with those for Appl
 * [UCR Time Series Classification Archive](http://www.cs.ucr.edu/~eamonn/time_series_data/)
 * [AWS public data sets (Amazon)](https://aws.amazon.com/public-datasets/) 
 * [Italian Covid-19 data (Protezione Civile)](https://opendatadpc.maps.arcgis.com/apps/opsdashboard/index.html#/b0c68bce2cce478eaac82fe38d4138b1) 
+
+_Note: Students attending only Module 1 or only Module 2 will still present their projects and hand in their written reports at the end of Module 2. If their numbers will not allow to readily form groups, they will work individually. Students who, in addition to TSL, will attend the 10h course "Statistical Methods for Large, Complex Data" (to be held later in the Spring Semester 2021) will continue their work, presenting their projects and handing in their written reports at the end of those additional 10h of instruction._ 
 
 **Attendance**: Due to restriction imposed by the COVID-19 epidemics, we expect lectures and Practicum sessions to be held online (with synchronous attendance) through the WebEx platform in use at the Sant’Anna School. However, classrooms have been reserved at the Sant’Anna School (Sede Centrale). If circumstances allow it, these classrooms can be used by at least part of the students to attend sessions in person. Prior to each session you will receive email with a WebEx link and information on whether, for that session, instructor and practicum coordinator will be physically in the classroom. Using the TSL “Reserve a classroom seat & mark attendance” link at the Github Wiki (right-sidebar), you can access a spreadsheet where you can reserve classroom seats. Through the same spreadsheet you can self-record attendance – which will be matched with records from a roll call held at the beginning of each session. We strongly encourage students to find effective ways to interact and work together on their group projects, e.g., utilizing platforms such as MS Teams, Slack or similar. 
 
