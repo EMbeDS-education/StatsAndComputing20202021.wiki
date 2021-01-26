@@ -19,7 +19,7 @@ This page explains how to install Python and the Jupyter editor in your machine.
 3. [Optional] Update pip if a warning is provided typing `python3 -m pip install --upgrade pip`
 4. [Optional] It is convenient to install ipykernel and to add a new kernel for this course
    1. `python3 -m pip install ipykernel`
-   2. `python3 -m ipykernel install --user --name=env_intro2python1920`
+   2. `python3 -m ipykernel install --user --name=env_intro2python2021`
    * _NOTE: This will help you maintaining a clean Python installation_
 5. [Optional] If you want to improve the usability of the editor, e.g. by adding an automatic Table of Contents, install [node.js](https://nodejs.org/it/download/). In class I will tell you how to enable this functionality
 
