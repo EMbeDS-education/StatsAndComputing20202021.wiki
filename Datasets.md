@@ -6,5 +6,8 @@ This page collects the datasets used by one or more courses.
   - [National COVID'19 Data](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/datasets/dpc-covid19-ita-andamento-nazionale.csv) (Downloaded from [here](https://raw.githubusercontent.com/pcm-dpc/COVID-19/master/dati-andamento-nazionale/dpc-covid19-ita-andamento-nazionale.csv) on 26/01/2021)  
   - [Regional COVID'19 Data](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/datasets/dpc-covid19-ita-regioni.csv) (Downloaded from [here](https://raw.githubusercontent.com/pcm-dpc/COVID-19/master/dati-regioni/dpc-covid19-ita-regioni.csv) on 26/01/2021)
 - [Titanic](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/datasets/TITANIC.xlsx) ([_Description_](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/datasets/Titanic_data_description.docx))
+  - [Version used in IPDP](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/datasets/TITANIC.csv)
+    - We reverted 'Gender' back to its String value. Think about how to preprocess it...
+    - We exported it into CSV 
 - [Urban](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/datasets/urban.xlsx) ([_Description_](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/datasets/urban.docx))
 
