@@ -1,14 +1,19 @@
-### Class 1: 
+### Lecture 1 & 2: Getting started
+1. Planning a Quantitative Research: Population, Sample, type of studies
+and data, sampling methods. 
+2. Quick review of Descriptive Statistics.
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/AS/slides/01.pdf)
 
-### Class 2:
-* [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/AS/slides/02.pdf)
-
-### Class 3:
+### Lecture 3: Basic inference
+* Point estimate, confidence intervals, hypothesis testing
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/AS/slides/03.pdf)
 
-### Class 4:
+###  Lecture 4: Linear regression analysis
+1. Basic Concepts of Multiple Regression, 
+2. Dummy Variables & Interactions, 
+3. Regression diagnostics.
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/AS/slides/04.pdf)
 
-### Class 5:
+### Lecture 5: The Generalized Linear Model
+* Introduction to the Generalized Linear Model with a Dichotomous outcome.
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/AS/slides/05.pdf)
