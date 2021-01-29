@@ -27,11 +27,10 @@ Compared to traditional courses on Statistics, this course provides a practicall
 learning with a focus on interpretation of statistical results.
 
 **Materials**: Statistics / David Freedman Robert Pisani (et Al.), a copy is available at the Sant’Anna
-library.
-
+library.<br/>
 Slides and other support materials for this course (together with those for _Topics in Statistical
 Learning_ by Francesca Chiaromonte, and _Introduction to Programming and Data Processing_ by
-Andrea Vandin and Daniele Licari) will be made available through this wiki.
+Andrea Vandin and Daniele Licari) will be made available through this page or pages accessible from the right-sidebar.
 
 **Attendance**:
 Due to restriction imposed by the COVID-19 epidemics, we expect lectures and
@@ -40,7 +39,7 @@ use at the Sant’Anna School. The recurrent meeting link is:
 - [https://sssup.webex.com/meet/cseghieri](https://sssup.webex.com/meet/cseghieri)
 
 In addition to a roll call at the beginning of each meeting, a spreadsheet for **self-recording of
-attendance** is available at the link in the right-sidebar
+attendance** is available at the link in the right-sidebar.
 
 Room reservations at the School are also being arranged so that, if circumstances will allow it,
 lectures may be held in person – at least for those able to attend. Information on potential in-person
