@@ -2,7 +2,7 @@
 1. Planning a Quantitative Research: Population, Sample, type of studies
 and data, sampling methods. 
 2. Quick review of Descriptive Statistics.
-* [Slides Part 1](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/AS/slides/1_class_02_02_21.pdf)
+* [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/AS/slides/1_class_02_02_21.pdf)
 
 ### Lecture 3: Basic inference
 * Point estimate, confidence intervals, hypothesis testing
