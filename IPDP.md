@@ -8,7 +8,8 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 ***
 
 
-**SYLLABUS INFORMATION** (_as of Feb 02, 2021 –- subject to change_)
+# SYLLABUS INFORMATION
+(_as of Feb 02, 2021 –- subject to change_)
 
 **Course responsible**: Andrea Vandin (andrea.vandin@santannapisa.it)
 
@@ -18,30 +19,31 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Duration**: Module 1 20h, February 22 – March 12, 2021; Module 2 10h, March 22 – March 31, 2021.
 
-**Description**: 
+### Description 
 This course introduces students to programming and data processing, using python as reference language.
 
 - **Module 1** introduces the students to the fundamental principles of structured programming with basic applications to data processing. The module starts from basic notions of programming (variables, data types, collections, control & repetition structures, functions & modules), up to basic data processing functionalities (loading, manipulation, and visualization of CSV data).
 
-- **Module 2** introduces the students to the components of typical pipelines for data analysis. It first builds the necessary toolset by introducing popular Python libraries for data manipulation/visualization (NumPy, Pandas), applied to simple applications. The toolset is then applied to a more complex case study on the classification of benign and malignant breast cancer, including aspects of data preprocessing, dimensionality reduction, clustering, and classification. The module concludes presenting KNIME, a popular python-integrated workflow-based language for data analysis.
+- **Module 2** introduces the students to the components of typical data analysis processes. It first builds the necessary toolset by introducing popular Python libraries for data manipulation/visualization (NumPy, Pandas), applied to simple applications. The toolset is then applied to a more complex case study on the classification of benign and malignant breast cancer, including aspects of data preprocessing, dimensionality reduction, clustering, and classification. The module concludes presenting KNIME, a popular python-integrated workflow-based language for data analysis.
 
-A student who has met the objectives of the course will acquire an understanding of the issues involved in structured computer programming, so to be able to make informed decisions. The student will be able to write Python programs of various nature, with a focus on complex data analysis tasks.
+A student who has met the objectives of the course will acquire an understanding of the issues involved in structured computer programming and data analysis, so to be able to make informed decisions. The student will be able to write Python programs of various nature, with a focus on complex data analysis tasks.
 
+###Materials
 The course makes extensive use of online services and game-based e-learning platforms to
-- distribute and automatically provide feedback for weekly coding assignments 
-- perform online quizzes to monitor the learning process
-- collect and distribute course material
+- [Repl](https://repl.it/): distribute and automatically provide feedback for weekly coding assignments 
+- [Kahoot](https://kahoot.com/): perform online quizzes to monitor the learning process
+- [GitHub wiki](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki): collect and distribute slides, code, and further course material
 
 Where possible, we will also coordinate some content and Practicum activities with the course Topics in Statistical Learning (Module 1: 20h, February 22 – March 12, 2021; Module 2: 10h, March 22 – April 4, 2021).
 
-**Materials**: Our reference text will be _Python for Data Analysis_ (M. Lutz, Learning Python. W. McKinney). Coding examples will be made available on GitHub, assignments on Repl.it, recap quiz on Kahoot. Links to further material might be provided.
+Our reference text will be _Python for Data Analysis_ (M. Lutz, Learning Python. W. McKinney). Coding examples will be made available on GitHub, assignments on Repl.it, recap quiz on Kahoot. Links to further material might be provided.
 
 We will employ **Pyhton** as the programming language and statistical software of choice for the course. For information and free downloads see the _setup your
 * _setup your machine_ entry on the right sidebar
 
-Slides and other support materials for this course (together with those for Applied Statistics by Chiara Seghieri, and Topics in Statistical Learning by Francesca Chiaromonte) will be made available through a [GitHub Wiki](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki).
 
-**Evaluation**: Students can attend single modules, therefore there will be an evaluation for each module. 
+###Evaluation
+Students can attend single modules, therefore there will be an evaluation for each module. 
 - **Module 1** Evaluation will be based on individual oral examinations on the topics covered in the course, starting from the students' solutions to the weekly assignments.
 - **Module 2** Evaluation will be based on oral examinations, starting from group project work and written reports to be held/handed in at the end of the course. Each group will use a given dataset (or propose one of interest), and apply to it techniques described during the course. The project report consists in a jupyterlab notebook with code cells containing data analysis tasks, and markup cells presenting the exercises and justifying the decision taken. 
 
