@@ -1,6 +1,6 @@
-This is the home page of the courses 
-- **Introduction to Programming and Data Processing Module 1**
-- **Introduction to Programming and Data Processing Module 2**
+This is the home page of the courses **Introduction to Programming and Data Processing**
+- **Module 1**
+- **Module 2**
 
 The right-sidebar can be used to navigate pages related to the course, e.g., to consult the calendar, access example datasets, reserve a classroom seat and mark attendance, and retrieve slides, code and materials for our Lectures. 
 
@@ -23,7 +23,7 @@ This course introduces students to programming and data processing, using python
 
 - **Module 1** introduces the students to the fundamental principles of structured programming with basic applications to data processing. The module starts from basic notions of programming (variables, data types, collections, control & repetition structures, functions & modules), up to basic data processing functionalities (loading, manipulation, and visualization of CSV data).
 
-- **Module 2** first builds the necessary toolset by introducing popular Python libraries for data manipulation/visualization (NumPy, Pandas), applied to simple applications. The toolset is then applied to a more complex case study on the classification of benign and malignant breast cancer, presenting the students the components of a typical data analysis pipeline (data preprocessing, dimensionality reduction, clustering, and classification). The module concludes presenting KNIME, a popular python-integrated workflow-based language for data analysis.
+- **Module 2** introduces the students to the components of typical pipelines for data analysis. It first builds the necessary toolset by introducing popular Python libraries for data manipulation/visualization (NumPy, Pandas), applied to simple applications. The toolset is then applied to a more complex case study on the classification of benign and malignant breast cancer, including aspects of data preprocessing, dimensionality reduction, clustering, and classification. The module concludes presenting KNIME, a popular python-integrated workflow-based language for data analysis.
 
 A student who has met the objectives of the course will acquire an understanding of the issues involved in structured computer programming, so to be able to make informed decisions. The student will be able to write Python programs of various nature, with a focus on complex data analysis tasks.
 
