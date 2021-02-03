@@ -3,7 +3,7 @@
 and data, sampling methods. 
 2. Quick review of Descriptive Statistics.
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/AS/slides/1_class_02_02_21.pdf)
-
+* [Slides part2](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/AS/slides/2_class_04_02_21.pdf)
 ### Lecture 3: Basic inference
 * Point estimate, confidence intervals, hypothesis testing
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/AS/slides/03.pdf)
