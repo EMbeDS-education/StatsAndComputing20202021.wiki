@@ -26,10 +26,10 @@ This course introduces students to programming and data processing, using python
 
 - **Module 2** introduces the students to the components of typical data analysis processes. It first builds the necessary toolset by introducing popular Python libraries for data manipulation/visualization (NumPy, Pandas), applied to simple applications. The toolset is then applied to a more complex case study on the classification of benign and malignant breast cancer, including aspects of data preprocessing, dimensionality reduction, clustering, and classification. The module concludes presenting KNIME, a popular python-integrated workflow-based language for data analysis.
 
-A student who has met the objectives of the course will acquire an understanding of the issues involved in structured computer programming and data analysis, so to be able to make informed decisions. The student will be able to write Python programs of various nature, with a focus on complex data analysis tasks.
+A student who has met the objectives of the course will acquire an understanding of the issues and tasks involved in structured computer programming and data analysis, so to be able to make informed decisions. The student will be able to write Python programs of various nature, with a focus on complex data analysis tasks.
 
 ### Materials
-The course makes extensive use of online services and game-based e-learning platforms to
+The course makes extensive use of online repositories and game-based e-learning platforms to
 - [Repl](https://repl.it/): distribute and automatically provide feedback for weekly coding assignments 
 - [Kahoot](https://kahoot.com/): perform online quizzes to monitor the learning process
 - [GitHub wiki](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki): collect and distribute slides, coding examples, and further course material
@@ -40,7 +40,8 @@ Suggested books are
 - Learning Python, M. Lutz
 - Python for Data Analysis, W. McKinney
 
-We will employ **Pyhton** as the programming language and statistical software of choice for the course. Please visit the _setup your machine_ entry on the right sidebar
+We will employ **Pyhton** as the programming language and statistical software of choice for the course. 
+- Please visit the _setup your machine_ entry on the right sidebar
 
 
 ### Evaluation
@@ -48,6 +49,6 @@ Students can attend single modules, therefore there will be an evaluation for ea
 - **Module 1**: Evaluation will be based on individual oral examinations on the topics covered in the course, starting from the students' solutions to the weekly assignments.
 - **Module 2**: Evaluation will be based on oral examinations, starting from group project work and written reports to be held/handed in at the end of the course. Each group will use a given dataset (or propose one of interest), and apply to it techniques described during the course. The project report consists of a jupyterlab notebook as those used by the lecturers.
 
-**Attendance**: Due to restriction imposed by the COVID-19 epidemics, we expect lectures and Practicum sessions to be held online (with synchronous attendance) through the WebEx platform in use at the Sant’Anna School. However, classrooms have been reserved at the Sant’Anna School (Sede Centrale). If circumstances allow it, these classrooms can be used by at least part of the students to attend sessions in person. Prior to each session, you will receive email with a WebEx link and information on whether, for that session, the lecturers will be physically in the classroom. Using the IPDP “Reserve a classroom seat & mark attendance” link at the Github Wiki (right-sidebar), you can access a spreadsheet where you can reserve classroom seats. Through the same spreadsheet you can self-record attendance – which will be matched with records from a roll call held at the beginning of each session. We strongly encourage students to find effective ways to interact and work together on their group projects, e.g., utilizing platforms such as MS Teams or similar. 
+**Attendance**: Due to restriction imposed by the COVID-19 epidemics, we expect lectures and Practicum sessions to be held online (with synchronous attendance) through the WebEx platform in use at the Sant’Anna School. However, classrooms have been reserved at the Sant’Anna School (Sede Centrale). If circumstances allow it, these classrooms can be used by at least part of the students to attend sessions in person. Prior to each session, you will receive email with a WebEx link and information on whether, for that session, the lecturers will be physically in the classroom. Using the IPDP _Reserve a classroom seat & mark attendance_ entry of the right-sidebar, you can access a spreadsheet where you can reserve classroom seats. Through the same spreadsheet you can self-record attendance – which will be matched with records from a roll call held at the beginning of each session. We strongly encourage students to find effective ways to interact and work together on their group projects, e.g., utilizing platforms such as MS Teams or similar. 
 
 **Prerequisites**: No prerequisites for Module 1, while Module 2 requires experience on computer programming obtained from attending Module 1. 
