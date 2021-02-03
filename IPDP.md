@@ -28,11 +28,13 @@ This course introduces students to programming and data processing, using python
 
 A student who has met the objectives of the course will acquire an understanding of the issues and tasks involved in structured computer programming and data analysis, so to be able to make informed decisions. The student will be able to write Python programs of various nature, with a focus on complex data analysis tasks.
 
+**Prerequisites**: No prerequisites for Module 1, while Module 2 requires experience on computer programming obtained from attending Module 1. 
+
 ### Materials
 The course makes extensive use of online repositories and game-based e-learning platforms to
+- [GitHub Wiki](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki): collect and distribute slides, coding examples, datasets, and further course material
 - [Repl](https://repl.it/): distribute and automatically provide feedback for weekly coding assignments 
 - [Kahoot](https://kahoot.com/): perform online quizzes to monitor the learning process
-- [GitHub wiki](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki): collect and distribute slides, coding examples, and further course material
 
 Where possible, we will also coordinate some content and Practicum activities with the course Topics in Statistical Learning (Module 1: 20h, February 22 – March 12, 2021; Module 2: 10h, March 22 – April 4, 2021).
 
@@ -50,5 +52,3 @@ Students can attend single modules, therefore there will be an evaluation for ea
 - **Module 2**: Evaluation will be based on oral examinations, starting from group project work and written reports to be held/handed in at the end of the course. Each group will use a given dataset (or propose one of interest), and apply to it techniques described during the course. The project report consists of a jupyterlab notebook as those used by the lecturers.
 
 **Attendance**: Due to restriction imposed by the COVID-19 epidemics, we expect lectures and Practicum sessions to be held online (with synchronous attendance) through the WebEx platform in use at the Sant’Anna School. However, classrooms have been reserved at the Sant’Anna School (Sede Centrale). If circumstances allow it, these classrooms can be used by at least part of the students to attend sessions in person. Prior to each session, you will receive email with a WebEx link and information on whether, for that session, the lecturers will be physically in the classroom. Using the IPDP _Reserve a classroom seat & mark attendance_ entry of the right-sidebar, you can access a spreadsheet where you can reserve classroom seats. Through the same spreadsheet you can self-record attendance – which will be matched with records from a roll call held at the beginning of each session. We strongly encourage students to find effective ways to interact and work together on their group projects, e.g., utilizing platforms such as MS Teams or similar. 
-
-**Prerequisites**: No prerequisites for Module 1, while Module 2 requires experience on computer programming obtained from attending Module 1. 
