@@ -2,7 +2,7 @@ This page collects the datasets used by one or more courses.
 
 - [Body fat](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/datasets/BODY_FAT.TXT) ([_Description_](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/datasets/DesciptionBodyFatdataset.doc))
 - [Breast Cancer Wisconsin Diagnostic](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/datasets/WDBC.csv) ([_Webpage_](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Diagnostic)), 
-[_Description_](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/datasets/WDBC.csv))
+[_Description_](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/datasets/WDBC.doc))
 
 - Italian COVID'19 data by Protezione Civile
   - [National COVID'19 Data](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/datasets/dpc-covid19-ita-andamento-nazionale.csv) (Downloaded from [here](https://raw.githubusercontent.com/pcm-dpc/COVID-19/master/dati-andamento-nazionale/dpc-covid19-ita-andamento-nazionale.csv) on 26/01/2021)  
