@@ -6,8 +6,8 @@ and data, sampling methods.
 * [Slides part2](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/AS/slides/2_class_04_02_21.pdf)
 ### Lecture 3: Basic inference
 * Point estimate, confidence intervals, hypothesis testing
-* [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/AS/slides/03.pdf)
-
+* [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/AS/slides/3_class_09_02_21.pdf)
+* [Slides part2](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/AS/slides/4_class_11_02_21.pdf)
 ###  Lecture 4: Linear regression analysis
 1. Basic Concepts of Multiple Regression, 
 2. Dummy Variables & Interactions, 
