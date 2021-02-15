@@ -12,8 +12,8 @@ and data, sampling methods.
 1. Basic Concepts of Multiple Regression, 
 2. Dummy Variables & Interactions, 
 3. Regression diagnostics.
-* [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/AS/slides/04.pdf)
+* [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/AS/slides/5_class_12_02_21.pdf)
 
 ### Lecture 5: The Generalized Linear Model
 * Introduction to the Generalized Linear Model with a Dichotomous outcome.
-* [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/AS/slides/05.pdf)
+* [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/AS/slides/6_class_12_02_21.pdf)
