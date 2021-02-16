@@ -1,6 +1,6 @@
 ## Module 1
 ### Class 1: 
-* [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/IPDP/slides/01introduction.pdf)
+* [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/slides/01introduction.pdf)
 * Juypter notebooks: 
     * [Console I/O and Variables](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/IPDP/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb) [[html]](https://htmlpreview.github.io/?https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/master/IPDP/jupyter/jupyterNotebooks/html/01ConsoleIOandVariables.html)
     * Created or modified in class
