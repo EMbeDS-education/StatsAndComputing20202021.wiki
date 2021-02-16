@@ -1,27 +1,37 @@
 This page explains how to install Python and the Jupyter editor in your machine.
 
 ## Install Python
-1. Visit the [download page of Python](https://www.python.org/downloads/)
-2. Download the most recent version of Python for your machine
+1. Visit the [download page of Python](https://www.python.org/downloads/release/python-386/)
+2. Download the version 3.8.X of Python for your machine
 3. Install the downloaded package
     1. If requested, select 'Add Python to PATH'
     2. If requested, disable path length limit
 4. Test your Python installation
    1. Open a terminal (Unix, Mac OS) or command prompt (Windows - just search for cmd)
-   2. Type `python3 --version`. You should get: `Python 3.8.2`
-   3. Otherwise type `python --version`. You should get: `Python 3.8.2`
+   2. Type `python3 --version`. You should get: `Python 3.8.6`
+   3. Otherwise type `python --version`. You should get: `Python 3.8.6`
+      * _NOTE: In the rest of this page we will refer as `python3` to either `python` or `python3` as used in these steps_
    4. Restart your machine
 
-## Install Jupyter
+
+## Install JupyterLab
 1. Open a terminal/command prompt 
 2. Install jupyter typing `python3 -m pip install jupyterlab`
-   * _NOTE: Use either `python3` or `python` according to step 4 above_
 3. [Optional] Update pip if a warning is provided typing `python3 -m pip install --upgrade pip`
-4. [Optional] It is convenient to install ipykernel and to add a new kernel for this course
-   1. `python3 -m pip install ipykernel`
-   2. `python3 -m ipykernel install --user --name=env_intro2python2021`
-   * _NOTE: This will help you maintaining a clean Python installation_
-5. [Optional] If you want to improve the usability of the editor, e.g. by adding an automatic Table of Contents, install [node.js](https://nodejs.org/it/download/). In class I will tell you how to enable this functionality
+4. [Optional] It is convenient to install ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation
+   1. Open a terminal/command prompt and move to a directory where you want to store configurations for this course (__not the code__): `cd the/directory/path`
+        *Note: whitespaces in this path will give problems. Avoid them*
+   3. Create a new virtual environment: `python3 -m venv  env_ipdp_2021`
+   4. Then activate it:
+      -	Linux/Mac: `source env_ipdp_2021/bin/activate`
+      -	Windows: `env_ipdp_2021\Scripts\activate`
+   5. Install ipykernel: `python3 -m pip install ipykernel`
+   6. Install a new kernel `python3 -m ipykernel install --user --name=env_ipdp_2021`
+   7. Deactivate the virtual environment:
+      -	Linux/Mac: `deactivate`
+      -	Windows: `env_ipdp_2021\Scripts\deactivate.bat` 
+
+At this point, you can start jupyter-lab in __any directory of your choice__, create a new notebook and select the kernel
 
 ## Test your system
 1. Open a terminal/command prompt
