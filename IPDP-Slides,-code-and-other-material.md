@@ -76,6 +76,10 @@ https://htmlpreview.github.io/?https://github.com/EMbeDS-education/StatsAndCompu
 * Juypter notebooks: 
     * [Topic](url)
 
+### Class 4: 
+* Juypter notebooks: 
+    * [Topic](url)
+
 ---
 # Further material
 Images, CSV files and other files necessary in some of the notebooks
