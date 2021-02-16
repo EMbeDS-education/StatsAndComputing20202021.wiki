@@ -17,8 +17,8 @@ This page explains how to install Python and the Jupyter editor in your machine.
 ## Install JupyterLab
 1. Open a terminal/command prompt 
 2. Install jupyter typing `python3 -m pip install jupyterlab`
-3. [Optional] Update pip if a warning is provided typing `python3 -m pip install --upgrade pip`
-4. [Optional] It is convenient to install ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation
+   * [Optional] Update pip if a warning is provided typing `python3 -m pip install --upgrade pip`
+3. [Optional] It is convenient to install ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation
    1. Open a terminal/command prompt and move to a directory where you want to store configurations for this course (__not the code__): `cd the/directory/path`
         *Note: whitespaces in this path will give problems. Avoid them*
    3. Create a new virtual environment: `python3 -m venv  env_ipdp_2021`
