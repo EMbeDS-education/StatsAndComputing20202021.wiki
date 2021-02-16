@@ -34,6 +34,8 @@ A student who has met the objectives of the course will acquire an understanding
 The course makes extensive use of online repositories and game-based e-learning platforms to
 - [GitHub Wiki](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki): collect and distribute slides, coding examples, datasets, and further course material
 - [Repl](https://repl.it/): distribute and automatically provide feedback for weekly coding assignments 
+  - [Our Repl team - FIRST TIME VISIT](http://bit.ly/IPDPSSSA20_21ReplFirst)
+  - [Our Repl team ](http://bit.ly/IPDPSSSA20_21Repl)
 - [Kahoot](https://kahoot.com/): perform online quizzes to monitor the learning process
 
 Where possible, we will also coordinate some content and Practicum activities with the course Topics in Statistical Learning (Module 1: 20h, February 22 – March 12, 2021; Module 2: 10h, March 22 – April 4, 2021).
