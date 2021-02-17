@@ -4,8 +4,8 @@
 * [Clustering Additions](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/1%20Clustering%20Additions.pdf)
 
 ### Lecture 3:
-* [PCA Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/1%20PCA%20Outline.pdf)
-* [PCA Additions](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/1%20PCA%20Additions.pdf)
+* [PCA Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/2%20PCA%20Outline.pdf)
+* [PCA Additions](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/2%20PCA%20Additions.pdf)
 
 ### Lecture 4:
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04.pdf)
