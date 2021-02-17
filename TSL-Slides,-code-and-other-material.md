@@ -1,6 +1,7 @@
 ## Module 1
 ### Lecture 1: 
-* [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/01.pdf)
+* [Clustering Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/1%20Clustering%20Outline.pdf)
+* [Clustering Additions](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/1%20Clustering%20Additions.pdf)
 
 ### Lecture 2:
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/02.pdf)
