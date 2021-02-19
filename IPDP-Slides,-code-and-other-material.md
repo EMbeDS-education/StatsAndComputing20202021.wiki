@@ -4,14 +4,13 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
 ## Module 1
 ### Class 1: 
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/slides/01introduction.pdf)
-* Juypter notebooks: 
+* Jupyter notebooks: 
     * [Console I/O and Variables](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb)]
     * Created or modified in class
         * [Hello, World!](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/IPDP/jupyter/jupyterNotebooks/inclass/01ConsoleIOandVariablesInClass.ipynb)
         * [Console I/O and Variables](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/IPDP/jupyter/jupyterNotebooks/inclass/HelloWorld.ipynb)
 ### Class 2:
-* [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/IPDP/slides/02DataTypesAndOperations.pdf)
-* Juypter notebooks: 
+* Jupyter notebooks: 
     * [Data types and operations](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/IPDP/jupyter/jupyterNotebooks/02DataTypesAndOperations.ipynb) [[rendered]](
 https://htmlpreview.github.io/?https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/master/IPDP/jupyter/jupyterNotebooks/html/02DataTypesAndOperations.html)
     * Created or modified in class
@@ -19,7 +18,7 @@ https://htmlpreview.github.io/?https://github.com/EMbeDS-education/StatsAndCompu
 
 ### Class 3:
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/IPDP/slides/03Collections.pdf)
-* Juypter notebooks: 
+* jupyter notebooks: 
     * [Collections and first taste of plots](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/master/IPDP/jupyter/jupyterNotebooks/03Collections.ipynb) [[rendered]](
 https://htmlpreview.github.io/?https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/master/IPDP/jupyter/jupyterNotebooks/html/03Collections.html)
     * Created or modified in class
@@ -27,14 +26,14 @@ https://htmlpreview.github.io/?https://github.com/EMbeDS-education/StatsAndCompu
 
 ### Class 4:
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/IPDP/slides/04ControlAndRepetitionStatements.pdf)
-* Juypter notebooks: 
+* jupyter notebooks: 
     * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/master/IPDP/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb) [[rendered]](
 https://htmlpreview.github.io/?https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/master/IPDP/jupyter/jupyterNotebooks/html/04ControlAndRepetitionStatements.html)
     * Created or modified in class
         * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/IPDP/jupyter/jupyterNotebooks/inclass/04ControlAndRepetitionStatementsInClass.ipynb) 
 
 ### Class 5:
-* Juypter notebooks: 
+* jupyter notebooks: 
     * [Functions and applications to analysis of SIR models](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/master/IPDP/jupyter/jupyterNotebooks/05Functions.ipynb) [[rendered]](
 https://htmlpreview.github.io/?https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/master/IPDP/jupyter/jupyterNotebooks/html/05Functions.html)
         * ERODE files of the SIR model [CRN](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/master/IPDP/jupyter/jupyterNotebooks/erodeModels/SIR_RN.ode), [ODE](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/master/IPDP/jupyter/jupyterNotebooks/erodeModels/SIR_ODE.ode)
@@ -45,7 +44,7 @@ https://htmlpreview.github.io/?https://github.com/EMbeDS-education/StatsAndCompu
         * [Creation of word clouds for COVID-related online news](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/IPDP/jupyter/jupyterNotebooks/inclass/05WordCloudCovidInClass.ipynb) 
 
 ### Class 6:
-* Juypter notebooks: 
+* jupyter notebooks: 
     * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/master/IPDP/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb) [[rendered]](
 https://htmlpreview.github.io/?https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/master/IPDP/jupyter/jupyterNotebooks/html/06ModulesExceptionsAndOOP.html)
        * Files imported by the main jupyter notebook to be put in the same folder of the main file.
@@ -58,7 +57,7 @@ https://htmlpreview.github.io/?https://github.com/EMbeDS-education/StatsAndCompu
         * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/IPDP/jupyter/jupyterNotebooks/inclass/06ModulesExceptionsAndOOPInClass.ipynb) 
 
 ### Class 7:
-* Juypter notebooks: 
+* jupyter notebooks: 
     * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/master/IPDP/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb) [[rendered]](
 https://htmlpreview.github.io/?https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/master/IPDP/jupyter/jupyterNotebooks/html/07NumPy_Pandas.html)
     * Created or modified in class
@@ -66,19 +65,19 @@ https://htmlpreview.github.io/?https://github.com/EMbeDS-education/StatsAndCompu
 
 ## Module 2
 ### Class 1: 
-* Juypter notebooks: 
+* jupyter notebooks: 
     * [Course description](url) [[rendered](url)]
     * [Advanced Libraries for data manipulation/visualization](url) [[rendered](url)]
 
 
 ### Class 2: 
-* Juypter notebooks: 
+* jupyter notebooks: 
   - [BreastCancer 1: Preprocessing and Unsupervised ML](url) [[rendered](url)]
      - [Modified in class](url)
 
 
 ### Class 3: 
-* Juypter notebooks: 
+* jupyter notebooks: 
   - [BreastCancer 2: Supervised ML](url) [[rendered](url)]
      - [Modified in class](url)
 
