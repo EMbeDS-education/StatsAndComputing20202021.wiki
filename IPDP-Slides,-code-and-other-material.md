@@ -17,7 +17,6 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
         * [Data types and operations](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/inclass/02DataTypesAndOperationsInClass.ipynb)
 
 ### Class 3:
-* [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/slides/03Collections.pdf)
 * jupyter notebooks: 
     * [Collections and first taste of plots](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/03Collections.ipynb) [[rendered]](
 https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/03Collections.ipynb)
