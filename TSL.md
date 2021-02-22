@@ -34,7 +34,7 @@ Compared to traditional courses on regression, linear models and multivariate st
 **Materials**: Our reference text will be _An Introduction to Statistical Learning – with Applications in R_ (James, Witten, Hastie, Tibshirani; Springer 2013). Two copies of the book are available at the SSSA library. Where possible and appropriate, we will also utilize an active learning approach, leveraging publicly available MOOC materials associated with this textbook. See:
 * http://www.springer.com/it/book/9781461471370 
 * http://www-bcf.usc.edu/~gareth/ISL/
-* http://www.r-bloggers.com/in-depth-introduction-to-machine-learning-in-15-hours-of- expert-videos/   
+* http://www.r-bloggers.com/in-depth-introduction-to-machine-learning-in-15-hours-of-expert-videos/   
 * https://www.r-bloggers.com/in-depth-introduction-to-machine-learning-in-15-hours-of-expert-videos/ 
 
 We will employ **R** as the statistical software of choice for the course. For information and free downloads see: 
