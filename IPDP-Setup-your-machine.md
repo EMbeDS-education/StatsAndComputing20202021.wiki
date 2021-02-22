@@ -30,6 +30,10 @@ This page explains how to install Python and the Jupyter editor in your machine.
    7. Deactivate the virtual environment:
       -	Linux/Mac: `deactivate`
       -	Windows: `env_ipdp_2021\Scripts\deactivate.bat` 
+4. [Optional] Install a speel-checker for Markdown cells
+   - python -m pip install jupyter_contrib_nbextensions
+   - jupyter contrib nbextension install --user
+   - jupyter nbextension enable spellchecker/main
 
 At this point, you can start jupyter-lab in __any directory of your choice__, create a new notebook and select the kernel
 
