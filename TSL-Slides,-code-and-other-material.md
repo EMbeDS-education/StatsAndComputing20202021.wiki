@@ -2,6 +2,7 @@
 ### Lecture 1 and 2: 
 * [Clustering Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/1%20Clustering%20Outline.pdf)
 * [Clustering Additions](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/1%20Clustering%20Additions.pdf)
+* [Clustering Practicum](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/main/TSL/practicum/clustering)
 
 ### Lecture 3:
 * [PCA Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/2%20PCA%20Outline.pdf)
