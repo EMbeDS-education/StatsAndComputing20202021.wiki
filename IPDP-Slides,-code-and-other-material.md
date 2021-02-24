@@ -16,8 +16,8 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
     * [Data types and operations](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/02DataTypesAndOperations.ipynb) [[rendered]](
 https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/02DataTypesAndOperations.ipynb)
     * Created or modified in class
-        * [Data types and operations](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/inclass/in_class_02DataTypesAndOperationsInClass.ipynb)
-* [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/kahoot/IPDP20202021_Class1.xlsx)
+        * [Data types and operations](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/in_class_02DataTypesAndOperations.ipynb)
+* [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/kahoot/IPDP20202021_Class01.xlsx)
 
 ### Class 3:
 * jupyter notebooks: 
