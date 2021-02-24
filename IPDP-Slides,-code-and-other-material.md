@@ -8,7 +8,7 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
     * [Console I/O and Variables](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb)]
     * Created or modified in class
         * [Hello, World!](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/HelloWorld.ipynb)
-        * [Console I/O and Variables](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/01ConsoleIOandVariables_in_class.ipynb)
+        * [Console I/O and Variables](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/in_class_01ConsoleIOandVariables.ipynb)
 * [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/kahoot/IPDP20202021_Class0.xlsx)
 
 ### Class 2:
