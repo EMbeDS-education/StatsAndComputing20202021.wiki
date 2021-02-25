@@ -34,6 +34,7 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
 * jupyter notebooks: 
     * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb) [[rendered]](
 https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb)
     * Created or modified in class
         * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/inclass/04ControlAndRepetitionStatementsInClass.ipynb) 
 
@@ -41,9 +42,11 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
 * jupyter notebooks: 
     * [Functions and applications to analysis of SIR models](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/05Functions.ipynb) [[rendered]](
 https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/05Functions.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/05Functions.ipynb)
         * ERODE files of the SIR model [CRN](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/erodeModels/SIR_RN.ode), [ODE](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/erodeModels/SIR_ODE.ode)
     * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb) [[rendered]](
 https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb)
     * Created or modified in class
         * [Functions and applications to analysis of SIR models](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/inclass/05FunctionsInClass.ipynb) 
         * [Creation of word clouds for COVID-related online news](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/inclass/05WordCloudCovidInClass.ipynb) 
@@ -52,6 +55,7 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
 * jupyter notebooks: 
     * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb) [[rendered]](
 https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb)
        * Files imported by the main jupyter notebook to be put in the same folder of the main file.
          * [Imported Python file](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/test_import_py.py)
          * [Imported Jupyter notebook](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/test_import_nb.ipynb)
@@ -65,6 +69,7 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
 * jupyter notebooks: 
     * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb) [[rendered]](
 https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/07NumPy_PandasInClass.ipynb)
     * Created or modified in class
         * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/inclass/07NumPy_PandasInClass.ipynb) 
 
