@@ -5,7 +5,7 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
 ### Class 1: 
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/slides/01introduction.pdf)
 * Jupyter notebooks: 
-    * [Console I/O and Variables](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb)]
+    * [Console I/O and Variables](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb)] [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb]
     * Created or modified in class
         * [Hello, World!](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/HelloWorld.ipynb)
         * [Console I/O and Variables](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/in_class_01ConsoleIOandVariables.ipynb)
