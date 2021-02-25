@@ -7,6 +7,7 @@
 ### Lecture 3:
 * [PCA Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/2%20PCA%20Outline.pdf)
 * [PCA Additions](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/2%20PCA%20Additions.pdf)
+* [PCA Practicum](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/main/TSL/practicum/PCA)
 
 ### Lecture 4:
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04.pdf)
