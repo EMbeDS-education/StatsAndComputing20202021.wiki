@@ -1,4 +1,4 @@
-We uploaded a collection of extra assignments on which you can _play_
+We uploaded a collection of extra coding exercises on which you can _play_
 
 Please visit [this page](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/main/IPDP/extra_assignments)
 - You will find extra assignments grouped by topic (e.g., input, numbers, if, ...)
