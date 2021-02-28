@@ -22,7 +22,7 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
 * [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/kahoot/IPDP20202021_Class01.xlsx)
 
 ### Class 3:
-* jupyter notebooks: 
+* Jupyter notebooks: 
     * [Collections and first taste of plots](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/03Collections.ipynb) [[rendered]](
 https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/03Collections.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/03Collections.ipynb)
@@ -31,7 +31,7 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
 * [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/kahoot/IPDP20202021_Class02.xlsx)
 
 ### Class 4:
-* jupyter notebooks: 
+* Jupyter notebooks: 
     * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb) [[rendered]](
 https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb)
@@ -39,7 +39,7 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
         * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/inclass/04ControlAndRepetitionStatementsInClass.ipynb) 
 
 ### Class 5:
-* jupyter notebooks: 
+* Jupyter notebooks: 
     * [Functions and applications to analysis of SIR models](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/05Functions.ipynb) [[rendered]](
 https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/05Functions.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/05Functions.ipynb)
@@ -52,7 +52,7 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
         * [Creation of word clouds for COVID-related online news](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/inclass/05WordCloudCovidInClass.ipynb) 
 
 ### Class 6:
-* jupyter notebooks: 
+* Jupyter notebooks: 
     * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb) [[rendered]](
 https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb)
@@ -66,7 +66,7 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
         * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/inclass/06ModulesExceptionsAndOOPInClass.ipynb) 
 
 ### Class 7:
-* jupyter notebooks: 
+* Jupyter notebooks: 
     * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb) [[rendered]](
 https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/07NumPy_PandasInClass.ipynb)
@@ -75,19 +75,19 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
 
 ## Module 2
 ### Class 1: 
-* jupyter notebooks: 
+* Jupyter notebooks: 
     * [Course description](url) [[rendered](url)]
     * [Advanced Libraries for data manipulation/visualization](url) [[rendered](url)]
 
 
 ### Class 2: 
-* jupyter notebooks: 
+* Jupyter notebooks: 
   - [BreastCancer 1: Preprocessing and Unsupervised ML](url) [[rendered](url)]
      - [Modified in class](url)
 
 
 ### Class 3: 
-* jupyter notebooks: 
+* Jupyter notebooks: 
   - [BreastCancer 2: Supervised ML](url) [[rendered](url)]
      - [Modified in class](url)
 
