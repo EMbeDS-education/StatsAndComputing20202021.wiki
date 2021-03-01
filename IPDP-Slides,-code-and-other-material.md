@@ -1,7 +1,7 @@
 To download a jupyter notebook, right-click on the link, and select 'Save link as'
 - Jupyter notebooks will be used as 'slides'
 
-## Module 1
+# Module 1
 ### Class 1: 
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/slides/01introduction.pdf)
 * Jupyter notebooks: 
@@ -74,7 +74,15 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
     * Created or modified in class
         * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/inclass/07NumPy_PandasInClass.ipynb) 
 
-## Module 2
+---
+### Further material
+Images, CSV files and other files necessary in some of the notebooks
+* [images](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/main/IPDP/jupyter/jupyterNotebooks/images)
+* [csv files](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/main/IPDP/jupyter/jupyterNotebooks/csv)
+
+---
+
+# Module 2
 ### Class 1: 
 * Jupyter notebooks: 
     * [Course description](url) [[rendered](url)]
@@ -104,8 +112,3 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
     - [KNIME Overview released on 08/02/2021](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/knime/KNIME_Introduction_20210208.pptx)
 
 
----
-# Further material
-Images, CSV files and other files necessary in some of the notebooks
-* [images](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/main/IPDP/jupyter/jupyterNotebooks/images)
-* [csv files](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/main/IPDP/jupyter/jupyterNotebooks/csv)
