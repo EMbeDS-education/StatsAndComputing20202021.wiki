@@ -36,7 +36,8 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
 https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb)
     * Created or modified in class
-        * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/inclass/04ControlAndRepetitionStatementsInClass.ipynb) 
+        * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/in_class_04ControlAndRepetitionStatements.ipynb) 
+* [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/kahoot/IPDP20202021_Class03.xlsx)
 
 ### Class 5:
 * Jupyter notebooks: 
