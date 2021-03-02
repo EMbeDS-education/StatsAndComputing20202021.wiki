@@ -9,6 +9,7 @@
 
 ### Lecture 4:
 * [Classification Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/3_Classification_Outline.pdf)
+* [Classification Practicum](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/main/TSL/practicum/classification)
 
 ### Lecture 5:
 * [Smooothing Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/4_Smoothing_Outline.pdf)
