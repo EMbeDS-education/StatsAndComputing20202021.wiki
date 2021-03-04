@@ -13,6 +13,7 @@
 
 ### Lecture 5:
 * [Smooothing Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/4_Smoothing_Outline.pdf)
+* [Smooothing Practicum](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/main/TSL/practicum/smoothing)
 
 ### Lecture 6:
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/06.pdf) 
