@@ -14,12 +14,13 @@
 ### Lecture 5:
 * [Smooothing Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/4_Smoothing_Outline.pdf)
 * [Smooothing Practicum](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/main/TSL/practicum/smoothing)
+* [Smooothing Info and Demos](https://rafalab.github.io/dsbook/smoothing.html) from a course by Rafael A. Irizarry
 
 ### Lecture 6:
-* [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/06.pdf) 
+* [Cross Validation Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/5_Cross_Validation_Outline.pdf) 
 
 ### Lecture 7:
-* [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/07.pdf)
+* [Resampling Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/6_Resampling_Outline.pdf)
 
 ## Module 2
 ### Lecture 1: 
