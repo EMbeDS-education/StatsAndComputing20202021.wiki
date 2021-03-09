@@ -65,7 +65,7 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
            * [Imported Python file](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/otherpath/test_import_py_Copy1.py)
            * [Imported Jupyter notebook](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/otherpath/test_import_nb_Copy1.ipynb)
     * Created or modified in class
-        * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/inclass/06ModulesExceptionsAndOOPInClass.ipynb) 
+        * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/inclass/in_class_06ModulesExceptionsAndOOP.ipynb) 
 
 ### Class 7:
 * Jupyter notebooks: 
