@@ -18,6 +18,7 @@
 
 ### Lecture 6:
 * [Cross Validation Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/5_Cross_Validation_Outline.pdf) 
+* [Cross Validation Practicum](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/main/TSL/practicum/crossvalidation)
 
 ### Lecture 7:
 * [Resampling Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/6_Resampling_Outline.pdf)
