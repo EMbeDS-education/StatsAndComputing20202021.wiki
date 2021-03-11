@@ -22,6 +22,7 @@
 
 ### Lecture 7:
 * [Resampling Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/6_Resampling_Outline.pdf)
+* [Resampling Practicum](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/main/TSL/practicum/resampling)
 
 ## Module 2
 ### Lecture 1: 
