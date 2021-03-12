@@ -77,7 +77,7 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb)
     * Created or modified in class
         * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/in_class_07NumPy_Pandas.ipynb) 
-
+* [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/kahoot/IPDP20202021_Classes05_06.xlsx)
 ---
 ### Further material
 Images, CSV files and other files necessary in some of the notebooks
