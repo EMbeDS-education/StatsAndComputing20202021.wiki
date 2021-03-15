@@ -89,13 +89,13 @@ Images, CSV files and other files necessary in some of the notebooks
 # Module 2
 ### Class 1: 
 * Jupyter notebooks: 
-    * [Course description](url) [[rendered](url)]
-    * [Advanced Libraries for data manipulation/visualization](url) [[rendered](url)]
+    * [Course and project description](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb)]
+    * [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb)]
 
 
 ### Class 2: 
 * Jupyter notebooks: 
-    * [Advanced Libraries for data manipulation/visualization](url) [[rendered](url)]
+    * [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb)]
 
 - KNIME material
   - [KNIME Workflows used in class](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/knime/IPDP.knar)
