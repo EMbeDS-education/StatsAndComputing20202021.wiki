@@ -34,7 +34,7 @@
 ### Lecture 3:
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/03M2.pdf)
 
-### Lecture 4:
+### Project Presentations:
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04M2.pdf)
 
 ---
