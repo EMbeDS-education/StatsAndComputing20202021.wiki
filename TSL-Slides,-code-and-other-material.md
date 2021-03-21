@@ -86,6 +86,7 @@ Loosely follow the format of a short journal article. Prepare the report includi
 > - You may also report on techniques that you explored and discarded 
 * References (as complete as you can).
 
+Try not to exceed 15 pages, excluding Appendix and References.
 
 ---
 # Further material
