@@ -24,6 +24,7 @@
 * [Resampling Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/6_Resampling_Outline.pdf)
 * [Resampling Practicum](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/main/TSL/practicum/resampling)
 
+---
 ## Module 2
 ### Lecture 8: 
 * [Ridge and LASSO Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/7_Ridge_and_LASSO_Outline.pdf)
@@ -34,6 +35,7 @@
 ### Lecture 10:
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/03M2.pdf)
 
+---
 ## Projects
 ### Oral Presentations - 3:00-6:00pm Thur April 1, 2021 :
 
@@ -72,16 +74,16 @@ Loosely follow the format of a short journal article. Prepare the report includi
 * Abstract (a summary with a clever spin)
 * Introduction (articulate background and motivation)
 * Methods 
--	Short description of data and preprocessing steps
--	Short description of computational and statistical methodology used
+> - Short description of data and preprocessing steps
+> - Short description of computational and statistical methodology used
 * Results
--	Description of results obtained; tables and figures
+> - Description of results obtained; tables and figures
 * Discussion
--	Scientific interpretation of results, as applicable
--	Description of future plans to pursue this line of research
+> - Scientific interpretation of results, as applicable
+> - Description of future plans to pursue this line of research
 * Appendix 
--	More details on Methods
--	You may also report on techniques that you explored and discarded 
+> - More details on Methods
+> - You may also report on techniques that you explored and discarded 
 * References (as complete as you can).
 
 
