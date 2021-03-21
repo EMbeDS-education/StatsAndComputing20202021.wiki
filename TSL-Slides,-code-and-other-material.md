@@ -25,13 +25,13 @@
 * [Resampling Practicum](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/main/TSL/practicum/resampling)
 
 ## Module 2
-### Lecture 1: 
+### Lecture 8: 
 * [Ridge and LASSO Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/7_Ridge_and_LASSO_Outline.pdf)
 
-### Lecture 2:
+### Lecture 9:
 * [Feature Selection Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/8_Feature_Selection_Outline.pdf)
 
-### Lecture 3:
+### Lecture 10:
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/03M2.pdf)
 
 ### Project Presentations:
