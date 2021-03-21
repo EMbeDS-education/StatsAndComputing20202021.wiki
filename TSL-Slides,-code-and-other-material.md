@@ -26,10 +26,10 @@
 
 ## Module 2
 ### Lecture 1: 
-* [Ridge and LASSO](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/7_Ridge_and_LASSO_Outline.pdf)
+* [Ridge and LASSO Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/7_Ridge_and_LASSO_Outline.pdf)
 
 ### Lecture 2:
-* [Feature Selection](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/8_Feature_Selection_Outline.pdf)
+* [Feature Selection Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/8_Feature_Selection_Outline.pdf)
 
 ### Lecture 3:
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/03M2.pdf)
