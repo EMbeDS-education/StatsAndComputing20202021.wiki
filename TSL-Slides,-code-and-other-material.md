@@ -34,27 +34,55 @@
 ### Lecture 10:
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/03M2.pdf)
 
-### Project Presentations -- April 1, 2021:
+## Projects
+### Oral Presentations - 3:00-6:00pm Thur April 1, 2021 :
 
-**Groups**
-1. Carlo Bosio, Michele Bersani, Federico Luisiani (SSSA Allievi) TSL 1. [Presentation Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04M2.pdf)
-2. Matteo Ronga, Bernardo D’Agostino, Laura Pittalis, Pietro Carlotti (SSSA Allievi) TSL 1. [Presentation Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04M2.pdf)
-3. Andrea Ghigi, Alessandro Marincioni, Luca Fusar Bassini (SSSA, SNS Allievi) TSL 1. [Presentation Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04M2.pdf)
-4. Tommaso Perniola, Luisa Wall, Filippo Michelis, Yijiang Fan (SSSA Allievi) TSL1, TSL 2. [Presentation Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04M2.pdf)
-5. Kevin Pirazzi Maffiola, Ekaterina Kirillova (MAIN and PhD Management) TSL 1, TSL 2. [Presentation Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04M2.pdf)
+1. Carlo Bosio, Michele Bersani, Federico Luisiani (SSSA Allievi) TSL 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04M2.pdf)
+2. Matteo Ronga, Bernardo D’Agostino, Laura Pittalis, Pietro Carlotti (SSSA Allievi) TSL 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04M2.pdf)
+3. Andrea Ghigi, Alessandro Marincioni, Luca Fusar Bassini (SSSA, SNS Allievi) TSL 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04M2.pdf)
+4. Tommaso Perniola, Luisa Wall, Filippo Michelis, Yijiang Fan (SSSA Allievi) TSL1, TSL 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04M2.pdf)
+5. Kevin Pirazzi Maffiola, Ekaterina Kirillova (MAIN and PhD Management) TSL 1, TSL 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04M2.pdf)
 
 **Instructions**
+
 Think of this as a short conference talk. It should be polished, engaging and clear. In terms of content, make sure you include
 * _Motivation and background_: what were the aims of your project, and what is the context – in terms of subject matter questions, and in terms of applicable statistical and computational tools. 
 * _What has been accomplished_: state clearly what you were able to accomplish during the course, illustrate methods used and results.
 * _Where are things going_: elaborate on future plans; can you envision what you did during the course as the basis for a continuing project/collaboration? 
+
 _Some parameters_:
-* Plan on ~20 minutes (to leave ~10 minutes for some comments and discussion).
+* Plan on ~20 minutes (to leave ~10 minutes for some comments and discussion at the end of each group presentation).
 * Plan on 8-10 slides. 
 * Have a final slide (in addition to the 8-10) with a complete list of references. 
 * Group members should alternate speaking.
 * Rehearse your presentation to make sure that it fits in the allotted time and that the transitions between group members are smooth.
 
+### Written Reports - due on Fri April 9, 2021.
+
+1. Carlo Bosio, Michele Bersani, Federico Luisiani (SSSA Allievi) TSL 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04M2.pdf)
+2. Matteo Ronga, Bernardo D’Agostino, Laura Pittalis, Pietro Carlotti (SSSA Allievi) TSL 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04M2.pdf)
+3. Andrea Ghigi, Alessandro Marincioni, Luca Fusar Bassini (SSSA, SNS Allievi) TSL 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04M2.pdf)
+4. Tommaso Perniola, Luisa Wall, Filippo Michelis, Yijiang Fan (SSSA Allievi) TSL1, TSL 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04M2.pdf)
+5. Kevin Pirazzi Maffiola, Ekaterina Kirillova (MAIN and PhD Management) TSL 1, TSL 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04M2.pdf)
+
+**Instructions**
+
+Loosely follow the format of a short journal article. Prepare the report including:
+* Title
+* Abstract (a summary with a clever spin)
+* Introduction (articulate background and motivation)
+* Methods 
+-	Short description of data and preprocessing steps
+-	Short description of computational and statistical methodology used
+* Results
+-	Description of results obtained; tables and figures
+* Discussion
+-	Scientific interpretation of results, as applicable
+-	Description of future plans to pursue this line of research
+* Appendix 
+-	More details on Methods
+-	You may also report on techniques that you explored and discarded 
+* References (as complete as you can).
 
 
 ---
