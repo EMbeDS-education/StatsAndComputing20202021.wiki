@@ -13,7 +13,7 @@
 * [Slides, code and other material](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/TSL-Slides,-code-and-other-material)
 ### [IPDP](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP)
 * [Enror & Reserve seat & mark attendance](https://docs.google.com/spreadsheets/d/1mJuChrUBFfLHJXjtGl6oi6ZFpJ2aozwBrvPjliMpfDA/edit#gid=0)
-* [Register group for M2 project](https://docs.google.com/document/d/1Hr4xLye5kcISAwxsOMywvkxeBoV0jPrHDJ64utnnfLc/edit)
+* [Register group for M2 project](https://docs.google.com/document/d/1Hr4xLye5kcISAwxsOMywvkxeBoV0jPrHDJ64utnnfLc/edit?usp=sharing)
 * [Slides, code and other material](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP-Slides,-code-and-other-material)
 * [Setup your machine](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP-Setup-your-machine)
 * [Extra coding exercises](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP-Extra-coding-exercises)
