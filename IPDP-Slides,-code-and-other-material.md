@@ -94,7 +94,9 @@ Images, CSV files and other files necessary in some of the notebooks
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb)
 
     * [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb)]
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
+    * Created or modified in class
+      - [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/M2_in_class_01NumPy_Pandas.ipynb)
 
 
 ### Class 2: 
