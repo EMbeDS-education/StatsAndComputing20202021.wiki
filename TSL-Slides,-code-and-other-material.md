@@ -35,7 +35,7 @@
 * [Feature Selection Practicum](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/main/TSL/practicum/subset)
 
 ### Lecture 10:
-* [Slides](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/03M2.pdf)
+* [Supervised Dimension Reduction Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/9_Supervised_Dim_Red_Outline.pdf)
 
 ---
 ## Projects
