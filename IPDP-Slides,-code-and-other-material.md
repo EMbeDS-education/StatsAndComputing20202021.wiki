@@ -122,6 +122,7 @@ Images, CSV files and other files necessary in some of the notebooks
     - [Modified in class](url)
 
 ### Class 4: 
+- Jupyter notebooks: 
   - [BreastCancer 2: Supervised ML](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb)]
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb)
      - [Modified in class](url)
