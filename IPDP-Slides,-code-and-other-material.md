@@ -117,7 +117,7 @@ Images, CSV files and other files necessary in some of the notebooks
 
 ### Class 3: 
 - Jupyter notebooks: 
-  - [BreastCancer 1: Preprocessing and Unsupervised ML](url) [[rendered](url)]
+  - [BreastCancer 1: Preprocessing and Unsupervised ML](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb)]
     - [Modified in class](url)
 
 ### Class 4: 
