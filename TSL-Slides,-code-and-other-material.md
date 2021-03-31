@@ -36,6 +36,7 @@
 
 ### Lecture 10:
 * [Supervised Dimension Reduction Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/9_Supervised_Dim_Red_Outline.pdf)
+* [Supervised Dimension Reduction Practicum](https://github.com/EMbeDS-education/StatsAndComputing20202021/tree/main/TSL/practicum/Supervised%20dimensional%20reduction)
 
 ---
 ## Projects
