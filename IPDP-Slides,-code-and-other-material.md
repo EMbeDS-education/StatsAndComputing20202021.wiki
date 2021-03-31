@@ -119,7 +119,7 @@ Images, CSV files and other files necessary in some of the notebooks
 - Jupyter notebooks: 
   - [BreastCancer 1: Preprocessing and Unsupervised ML](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/IPDP/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb)]
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb)
-    - [Modified in class](url)
+   - [NLP project description](https://colab.research.google.com/drive/12VYt8Z7wXnTKZUHS9NciAE57whZ4KcnU#scrollTo=1rEC5B5T4oam)
 
 ### Class 4: 
 - Jupyter notebooks: 
