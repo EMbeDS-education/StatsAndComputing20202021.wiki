@@ -43,6 +43,7 @@ Where possible, we will also coordinate some content and Practicum activities wi
 Suggested books are 
 - Learning Python, M. Lutz
 - Python for Data Analysis, W. McKinney
+- Statistics and Machine Learning in Python, E.Duchesnay, T.Löfstedt, F.Younes
 
 We will employ **Pyhton** as the programming language and statistical software of choice for the course. 
 - Please visit the _setup your machine_ entry on the right sidebar
