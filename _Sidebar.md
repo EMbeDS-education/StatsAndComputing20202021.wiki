@@ -17,3 +17,6 @@
 * [Slides, code and other material](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP-Slides,-code-and-other-material)
 * [Setup your machine](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP-Setup-your-machine)
 * [Extra coding exercises](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP-Extra-coding-exercises)
+### [SMLCD](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/SMLCD)
+* [Reserve seat & mark attendance](https://docs.google.com/spreadsheets/d/1mJuChrUBFfLHJXjtGl6oi6ZFpJ2aozwBrvPjliMpfDA/edit#gid=1198737376)
+* [Slides, code and other material](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/SMLCD-Slides,-code-and-other-material)
