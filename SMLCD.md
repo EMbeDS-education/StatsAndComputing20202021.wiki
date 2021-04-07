@@ -1,4 +1,4 @@
-This is the home page of the course **Statistical methods for Large, Complex Data**, Modules 1 and 2.
+This is the home page of the course **Statistical methods for Large, Complex Data**.
 
 The right-sidebar can be used to navigate pages related to the course, e.g., to mark attendance, and retrieve slides, code and materials for our Lectures.
 
