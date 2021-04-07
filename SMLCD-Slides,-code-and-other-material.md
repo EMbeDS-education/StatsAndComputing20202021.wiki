@@ -1,4 +1,4 @@
-## WARNING! UNDER CONSTRUCTIONS (LINKS TO BE UPDATED)
+## WARNING! UNDER CONSTRUCTION (LINKS TO BE UPDATED)
 
 ### Lecture 1: 
 * [XXX Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/1_Clustering_Outline.pdf)
