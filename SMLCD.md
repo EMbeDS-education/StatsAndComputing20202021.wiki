@@ -7,8 +7,8 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 **SYLLABUS INFORMATION** (_as of April 7, 2021 –- subject to change_)
 
 **Instructors**: 
-Francesca Chiaromonte (francesca.chiaromonte@santannapisa.it)
-Andrea Vandin (andrea.vandin@santannapisa.it)
+* Francesca Chiaromonte (francesca.chiaromonte@santannapisa.it)
+* Andrea Vandin (andrea.vandin@santannapisa.it)
  
 **Language**: English
 
