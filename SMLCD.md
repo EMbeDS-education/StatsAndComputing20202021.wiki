@@ -14,7 +14,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Description**: This course will introduce the students to a variety of statistical methods used to analyze the large, complex data sets that are increasingly common in many scientific fields. Subjects covered will include a quick overview of (i) shrinkage, sparsification and feature selection methods for high dimensional supervised problems; and (ii) resampling and cross-validation techniques for the assessment of statistical procedures; followed by some topics on (iii) feature screening algorithms for ultra-high dimensional supervised problems; (iv) subsampling/partitioning approaches for ultra-high sample sizes; and (if time allows) (v) classification for very unbalanced datasets. In addition, we will cover selected topics in computing.  
 
-**Materials**: Reference books (pdf versions and additional information available at the links below))
+**Materials**: Reference books (pdf versions and additional information available at the links below)
 * G. James, D. Witten, T. Hastie & R. Tibshirani. An Introduction to Statistical Learning with Applications in R. http://www-bcf.usc.edu/~gareth/ISL/
 * B. Efron & T. Hastie. Computer Age Statistical Inference. https://web.stanford.edu/~hastie/CASI/ 
 
