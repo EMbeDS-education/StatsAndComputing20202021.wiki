@@ -8,7 +8,7 @@ Three of the courses are designed for the allievi of the School but open to all 
 Please find the general calendar at:
 - [General calendar](https://docs.google.com/viewer?url=https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/GeneralCalendar.pdf)
 
-The fourth is designed for doctoral students in the Economics PhD but is again open to all interested students. Again, you can click on the link below, or use the links in the right-sidebar
+The fourth is designed for doctoral students in the Economics PhD but is again open to all interested students.<br/>Again, you can click on the link below, or use the links in the right-sidebar
 - [Statistical Methods for Large, Complex Data](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/SMLCD)
 
 ---
