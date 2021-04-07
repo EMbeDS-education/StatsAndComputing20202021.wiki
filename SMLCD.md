@@ -6,7 +6,9 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **SYLLABUS INFORMATION** (_as of April 7, 2021 –- subject to change_)
 
-**Instructors**: Francesca Chiaromonte (francesca.chiaromonte@santannapisa.it), Andrea Vandin (andrea.vandin@santannapisa.it)
+**Instructors**: 
+Francesca Chiaromonte (francesca.chiaromonte@santannapisa.it)
+Andrea Vandin (andrea.vandin@santannapisa.it)
  
 **Language**: English
 
@@ -18,7 +20,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 * G. James, D. Witten, T. Hastie & R. Tibshirani. An Introduction to Statistical Learning with Applications in R. http://www-bcf.usc.edu/~gareth/ISL/
 * B. Efron & T. Hastie. Computer Age Statistical Inference. https://web.stanford.edu/~hastie/CASI/ 
 
-Slides and other support materials for this course (together with those for other related courses) will be made available through a will be made available through a [GitHub Wiki](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki).
+Slides and other support materials for this course (together with those for other related courses) will be made available through a [GitHub Wiki](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki).
 
 **Attendance and Evaluation**: A rollcall will be performed at the beginning of each session, and students will be asked to also self-record attendance on a spreadsheet accessible through the GitHub Wiki (see right-sidebar). Students who have attended Topics in Statistical Learning (Modules 1 and/or 2) will present their projects and hand in written reports at the end of SMLCD. Students attending only SMLCD will receive a pass/no pass evaluation based on attendance and participation.
 
