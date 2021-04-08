@@ -1,11 +1,8 @@
-### Lecture 1: 
-* [High Dimensional Supervised Problems Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/SMLCD/slides/1_High Dimensional_Supervised_Problems_Outline.pdf)
+### Lecture 1 and 2: 
+* [High Dimensional Supervised Problems Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/SMLCD/slides/1_High_Dimensional_Supervised_Problems_Outline.pdf)
 
-### Lecture 2: 
-* [Ultra-High Dimensional Supervised Problems Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/SMLCD/slides/2_UltraHigh Dimensional_Supervised_Problems_Outline.pdf)
-
-### Lecture 3:
-* [XXX Outline]
+### Lecture 3: 
+* [Ultra-High Dimensional Supervised Problems Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/SMLCD/slides/2_UltraHigh_Dimensional_Supervised_Problems_Outline.pdf)
 
 ### Lecture 4:
 * [XXX Outline]
