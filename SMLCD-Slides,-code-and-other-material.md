@@ -1,28 +1,26 @@
-## WARNING! UNDER CONSTRUCTION (LINKS TO BE UPDATED)
-
 ### Lecture 1: 
-* [XXX Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/1_Clustering_Outline.pdf)
+* [High Dimensional Supervised Problems Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/SMLCD/slides/1_High Dimensional_Supervised_Problems_Outline.pdf)
 
 ### Lecture 2: 
-* [XXX Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/1_Clustering_Outline.pdf)
+* [Ultra-High Dimensional Supervised Problems Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/SMLCD/slides/2_UltraHigh Dimensional_Supervised_Problems_Outline.pdf)
 
 ### Lecture 3:
-* [XXX Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/2_PCA_Outline.pdf)
+* [XXX Outline]
 
 ### Lecture 4:
-* [XXX Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/3_Classification_Outline.pdf)
+* [XXX Outline]
 
 ### Lecture 5:
-* [XXX Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/4_Smoothing_Outline.pdf)
+* [XXX Outline]
 
 ### Lecture on computing I:
-* [XXX Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/5_Cross_Validation_Outline.pdf) 
+* [XXX Outline] 
 
 ### Lecture on computing II:
-* [XXX Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/6_Resampling_Outline.pdf)
+* [XXX Outline]
 
 ### Presentation session:
-* Group XXXX, [Presentation](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/TSL/slides/6_Resampling_Outline.pdf)
+* Group XXXX, [Presentation]
 
 ---
 # Further material
