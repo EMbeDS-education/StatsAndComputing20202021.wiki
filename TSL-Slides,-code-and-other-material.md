@@ -46,7 +46,7 @@
 2. Matteo Ronga, Bernardo D’Agostino, Laura Pittalis, Pietro Carlotti (SSSA Allievi) TSL 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/TSL/projects/DAgostino-Ronga-Pittalis-Carlotti.pdf)
 3. Andrea Ghigi, Alessandro Marincioni, Luca Fusar Bassini (SSSA, SNS Allievi) TSL 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/TSL/projects/Ghigi-Marincioni-Fusar%20Bassini.pdf)
 4. Tommaso Perniola, Luisa Wall, Filippo Michelis, Yijiang Fan (SSSA Allievi) TSL1, TSL 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/TSL/projects/Fan-Michelis_Perniola-Wall.pptx)
-5. Kevin Pirazzi Maffiola (PhD Management) TSL1, TSL2, Ekaterina Kirillova (MAIN) TSL 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/master/TSL/slides/04M2.pdf)
+5. Kevin Pirazzi Maffiola (PhD Management) TSL1, TSL2, Ekaterina Kirillova (MAIN) TSL 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/TSL/projects/Kirillova-Pirazzi.pdf)
 
 **Instructions**
 
