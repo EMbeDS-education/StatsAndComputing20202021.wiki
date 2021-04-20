@@ -11,12 +11,18 @@
 * [XXX Outline]
 
 ### Lecture on computing I & II:
-* Jupyter notebooks: 
+* __Jupyter notebooks__: 
     * [Advanced Libraries for data manipulation/visualization in Python](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/SMLCD/jupyter/jupyterNotebooks/computing_NumPy_Pandas.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/SMLCD/jupyter/jupyterNotebooks/computing_NumPy_Pandas.ipynb)]
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/SMLCD/jupyter/jupyterNotebooks/computing_NumPy_Pandas.ipynb) 
     * Created or modified in class
       - [Advanced Libraries for data manipulation/visualization in Python](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/SMLCD/jupyter/jupyterNotebooks/in_class_computing_NumPy_Pandas.ipynb)
-
+* __Notes__
+  * This material is based on two classes in the _middle_ of course [IPDP: Introduction to Programming in Python](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP)
+    * Is it too advanced for you? Take a look at the [material from Module 1](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP-Slides,-code-and-other-material)
+      - _Introduction to programming by computer scientists for non-computer scientists_
+    * Do you want to see more? Take a look at the [material from Module 2](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP-Slides,-code-and-other-material)
+      - _Introduction to Machine Learning in Python_
+    * Please, follow [these instructions](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP-Slides,-code-and-other-material) to configure your machine
 
 
 
