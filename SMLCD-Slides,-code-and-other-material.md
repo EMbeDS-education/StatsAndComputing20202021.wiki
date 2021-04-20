@@ -22,7 +22,7 @@
     * Do you want to see more? Take a look at the [material from Module 2](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP-Slides,-code-and-other-material)
       - _Introduction to Machine Learning in Python_
     * Please, follow [these instructions](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki/IPDP-Slides,-code-and-other-material) to configure your machine
-
+      * Or follow the link for the cloud-based version!
 
 
 ### Lecture on computing II:
