@@ -10,11 +10,18 @@
 ### Lecture 5:
 * [XXX Outline]
 
-### Lecture on computing I:
-* [XXX Outline] 
+### Lecture on computing I & II:
+* Jupyter notebooks: 
+    * [Advanced Libraries for data manipulation/visualization in Python](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/SMLCD/jupyter/jupyterNotebooks/computing_NumPy_Pandas.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/SMLCD/jupyter/jupyterNotebooks/computing_NumPy_Pandas.ipynb)]
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/SMLCD/jupyter/jupyterNotebooks/computing_NumPy_Pandas.ipynb) 
+    * Created or modified in class
+      - [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/SMLCD/jupyter/jupyterNotebooks/in_class_computing_NumPy_Pandas.ipynb)
+
+
+
 
 ### Lecture on computing II:
-* [XXX Outline]
+* _See links in previous item_
 
 ### Presentation session:
 * Group XXXX, [Presentation]
