@@ -22,9 +22,6 @@
       * Or follow the link for the cloud-based version [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/SMLCD/jupyter/jupyterNotebooks/computing_NumPy_Pandas.ipynb)
 
 
-### Lecture on computing II:
-* _See previous item_
-
 ### Presentation session:
 * Group XXXX, [Presentation]
 
