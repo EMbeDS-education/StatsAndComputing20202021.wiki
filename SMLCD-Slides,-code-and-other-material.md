@@ -26,7 +26,7 @@
 
 
 ### Lecture on computing II:
-* _See links in previous item_
+* _See links in the previous item_
 
 ### Presentation session:
 * Group XXXX, [Presentation]
