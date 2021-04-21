@@ -6,6 +6,7 @@
 
 ### Lecture 5:
 * [Ultra-High Sample Size Supervised Problems Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/SMLCD/slides/3_Ultra-High_Sample_Size_Supervised_Problems_Outline.pdf)
+* [Unbalanced Supervised Problems Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/SMLCD/slides/4_Unbalanced_Supervised_Problems_Outline.pdf)
 
 ### Lectures on computing I & II:
 * __Jupyter notebooks__: 
