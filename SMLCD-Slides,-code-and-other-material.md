@@ -11,8 +11,7 @@
 ### Lectures on computing I & II:
 * __Jupyter notebooks__: 
     * [Advanced Libraries for data manipulation/visualization in Python](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/SMLCD/jupyter/jupyterNotebooks/computing_NumPy_Pandas.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/SMLCD/jupyter/jupyterNotebooks/computing_NumPy_Pandas.ipynb)]
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/SMLCD/jupyter/jupyterNotebooks/computing_NumPy_Pandas.ipynb) 
-      * [Modified in class](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/SMLCD/jupyter/jupyterNotebooks/in_class_computing_NumPy_Pandas.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/SMLCD/jupyter/jupyterNotebooks/computing_NumPy_Pandas.ipynb)
 * __Results of the Kahoot quiz__
   * Can be found [here](https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/SMLCD/kahoot/SMLCD20_21_Computing_Kahoot.xlsx)
 * __Notes__
