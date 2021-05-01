@@ -33,8 +33,12 @@
       * Or follow the link for the cloud-based version [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/SMLCD/jupyter/jupyterNotebooks/computing_NumPy_Pandas.ipynb)
 
 
-### Presentation session:
-* Group XXXX, [Presentation]
+## Projects
+For TSL+SMLCD, Mila Andreani, Lorenzo Bellomo, Andrea Pugnana, Laura State, Jack Tacchi (SNS PhD Data Science) 
+* [Presentation] (https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/SMLCD/slides/Andreani-Bellomo-Pugnana-State-Tacchi.pdf)
+* [Written Report]
+
+
 
 ---
 # Further material
