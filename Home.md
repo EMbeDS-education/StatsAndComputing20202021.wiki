@@ -1,4 +1,4 @@
-This website collects materials from four courses on _Statistics and Data Processing_ offered at the Sant'Anna School of Advanced Studies for the academic year 2020/2021. 
+This website collects materials from four courses on _Statistics, Computing and Data Processing_ offered at the Sant'Anna School of Advanced Studies for the academic year 2020/2021. 
 - These courses provide skills and notions critical for the research promoted by [EMbeDS](https://www.embeds.santannapisa.it/).
 
 Three of the courses are designed for the allievi of the School but open to all interested students. You can click on the links below, or use the ones in the right-sidebar
