@@ -36,7 +36,7 @@
 ## Projects
 For TSL+SMLCD, Mila Andreani, Lorenzo Bellomo, Andrea Pugnana, Laura State, Jack Tacchi (SNS PhD Data Science) 
 * [Presentation](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/SMLCD/slides/Andreani-Bellomo-Pugnana-State-Tacchi.pdf)
-* [Written Report]
+* [Written Report](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/SMLCD/slides/TSL+SMLCD_Report_Andreani_Bellomo_Pugnana_State_Tacchi.pdf)
 
 
 
