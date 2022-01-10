@@ -1,3 +1,5 @@
+# TO BE UPDATED
+
 ### Lecture 1 & 2: Getting started
 1. Planning a Quantitative Research: Population, Sample, type of studies
 and data, sampling methods. 
